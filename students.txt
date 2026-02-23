@@ -1,0 +1,5 @@
+101,Daphnie,BSIT,89
+102,Lily,BSCS,92
+103,Jane,BSIT,75
+104,David,BSCS,85
+105,Yuna,BSIT,90
